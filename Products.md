@@ -1,38 +1,38 @@
-•	Barcode Printers
-•	Barcode Scanners
-•	Receipt Printer
-•	Barcode Labels
-•	Barcode Ribbons
-•	Mobile Computers
-•	EAS System
-•	Access System
-•	Card Printing Solution
-•	Smart Card Solutions
-•	RFID System
-•	POS Solutions
-•	Dymo Label Printer
-•	Baracoda Bluetooth Scanners
-•	Printing Accessories
-•	Software Solutions
-•	Brother Label Printers
-•	Industrial Printer
-•	Industrial Printer Inks
-•	Epson Label Printers
-•	Kodak Scanner
-•	Thermal PrintHeads
-•	Samsung Printer
-•	Hand Labellers
-•	Printer Ribbons
-•	Barcode Registration In India
-•	MICR Readers
-•	Weighing Machine
-•	Ferrule Printer
-•	Signage Printers
-•	Line Matrix Printer
-•	Barcode Varifier
-•	Casio Label Printers
-•	Hand-Held Terminal
-•	Casio Calculators
-•	CASIO Electronic Dictionary
-•	Sublimation Printers
-•	Label Applicator
+•	[Barcode Printers](http://www.indianbarcode.com/products/barcode-printers)
+•	[Barcode Scanners](http://www.indianbarcode.com/products/barcode-scanners)
+•	[Receipt Printer](http://www.indianbarcode.com/products/receipt-printer)
+•	[Barcode Labels](http://www.indianbarcode.com/products/barcode-labels)
+•	[Barcode Ribbons](http://www.indianbarcode.com/products/barcode-ribbons)
+•	[Mobile Computers](http://www.indianbarcode.com/products/mobile-computers)
+•	[EAS System](http://www.indianbarcode.com/products/eas-system)
+•	[Access System](http://www.indianbarcode.com/products/access-system)
+•	[Card Printing Solution](http://www.indianbarcode.com/products/card-printing-solution)
+•	[Smart Card Solutions](http://www.indianbarcode.com/products/smart-card-solutions)
+•	[RFID System](http://www.indianbarcode.com/products/rfid-system)
+•	[POS Solutions](http://www.indianbarcode.com/products/pos-solutions)
+•	[Dymo Label Printer](http://www.indianbarcode.com/products/dymo-label-printer)
+•	[Baracoda Bluetooth Scanners](http://www.indianbarcode.com/products/baracoda-bluetooth-scanners)
+•	[Printing Accessories](http://www.indianbarcode.com/products/printing-accessories)
+•	[Software Solutions](http://www.indianbarcode.com/products/software-solutions)
+•	[Brother Label Printers](http://www.indianbarcode.com/products/brother-label-printers)
+•	[Industrial Printer](http://www.indianbarcode.com/products/industrial-printer)
+•	[Industrial Printer Inks](http://www.indianbarcode.com/products/industrial-printer-inks)
+•	[Epson Label Printers](http://www.indianbarcode.com/products/epson-label-printers)
+•	[Kodak Scanner](http://www.indianbarcode.com/products/kodak-scanner)
+•	[Thermal PrintHeads](http://www.indianbarcode.com/products/thermal-printheads)
+•	[Samsung Printer](http://www.indianbarcode.com/products/samsung-printer)
+•	[Hand Labellers](http://www.indianbarcode.com/products/hand-labellers)
+•	[Printer Ribbons](http://www.indianbarcode.com/products/printer-ribbons)
+•	[Barcode Registration In India](http://www.indianbarcode.com/products/barcode-registration-in-india)
+•	[MICR Readers](http://www.indianbarcode.com/products/micr-readers)
+•	[Weighing Machine](http://www.indianbarcode.com/products/weighing-machine)
+•	[Ferrule Printer](http://www.indianbarcode.com/products/ferrule-printer)
+•	[Signage Printers](http://www.indianbarcode.com/products/signage-printers)
+•	[Line Matrix Printer](http://www.indianbarcode.com/products/line-matrix-printer)
+•	[Barcode Varifier](http://www.indianbarcode.com/products/barcode-varifier)
+•	[Casio Label Printers](http://www.indianbarcode.com/products/casio-label-printers)
+•	[Hand-Held Terminal](http://www.indianbarcode.com/products/hand-held-terminal)
+•	[Casio Calculators](http://www.indianbarcode.com/products/casio-calculators)
+•	[CASIO Electronic Dictionary](http://www.indianbarcode.com/products/casio-electronic-dictionary)
+•	[Sublimation Printers](http://www.indianbarcode.com/products/sublimation-printers)
+•	[Label Applicator](http://www.indianbarcode.com/products/label-applicator)
